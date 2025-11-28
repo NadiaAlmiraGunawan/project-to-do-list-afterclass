@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To Do List</title>
+    <link rel="stylesheet" href="style/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>To Do List</h1>
+
+      <div class="input-group">
+        <select id="tasktype" class="input-select-button">
+          <option value="kegiatan">kegiatan</option>
+          <option value="tugas">tugas</option>
+          <option value="wishlist">wishlist</option>
+        </select>
+
+        <input
+          type="text"
+          id="todoInput"
+          placeholder="masukan list"
+          class="input-select-button"
+        />
+
+        <button id="addBtn" class="button">Tambah</button>
+      </div>
+    </div>
+
+    <ul id="tasklist"></ul>
+
+    <script type="module" src="to-do-list.js"></script>
+  </body>
+</html>
